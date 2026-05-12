@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/Realty/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/Realty/Data/**" />
+		<Compile Remove="$(PkgPath)/Realty/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/Realty/Schemas\**" />
+		<Compile Remove="$(PkgPath)/Realty/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Realty/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Realty/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Realty/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Realty/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Realty/Resources/**" />
+		<None Remove="$(PkgPath)/Realty/Assemblies/**" />
+		<None Remove="$(PkgPath)/Realty/Data/**" />
+		<None Remove="$(PkgPath)/Realty/SqlScripts/**" />
+		<None Remove="$(PkgPath)/Realty/Schemas/**" />
+		<None Remove="$(PkgPath)/Realty/Resources/**" />
+  </ItemGroup>
+</Project>
